@@ -4,7 +4,7 @@
       "command": "java",
       "args": [
         "-jar",
-        "D:\\codebase\\mcp\\target\\mcp-0.0.1-SNAPSHOT.jar"
+        "D:\\codebase\\gh\\mcp-server\\target\\mcp-0.0.1-SNAPSHOT.jar"
       ]
     }
   }
